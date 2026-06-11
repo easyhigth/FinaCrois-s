@@ -1,0 +1,15 @@
+{
+  "name": "FinaCroisés — Mots croisés de finance",
+  "short_name": "FinaCroisés",
+  "description": "Mots croisés de finance : 210 niveaux, 100% hors-ligne.",
+  "start_url": "./finacroises.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {"src": "cw-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "cw-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
