@@ -2,7 +2,7 @@
   "name": "FinaCroisés — Mots croisés de finance",
   "short_name": "FinaCroisés",
   "description": "Mots croisés de finance : 210 niveaux, 100% hors-ligne.",
-  "start_url": "./finacroises.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
